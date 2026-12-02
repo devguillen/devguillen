@@ -1,20 +1,22 @@
-<div align="center">
+<img align="right" width="270" src="./image.gif" alt="Gabriel Guillen" />
 
-# Olá, eu sou o Gabriel Guillen 👋
+# Gabriel Guillen
 
-<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=2F81F7&center=true&vCenter=true&width=620&lines=Desenvolvedor+Back-end+%7C+Full+Stack;PHP+%C2%B7+TypeScript+%C2%B7+Vue.js+%C2%B7+Java;APIs+REST+%C2%B7+Docker+%C2%B7+PostgreSQL" alt="Desenvolvedor Back-end | Full Stack" /></a>
+<a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2F81F7&vCenter=true&width=420&lines=Desenvolvedor+Back-end+%7C+Full+Stack;PHP+%C2%B7+TypeScript+%C2%B7+Vue.js+%C2%B7+Java;APIs+REST+%C2%B7+Docker+%C2%B7+PostgreSQL" alt="Desenvolvedor Back-end | Full Stack" /></a>
+
+💼 Estagiário Full Stack na **Firedev IT** · projeto **Sicredi Pioneira**<br/>
+🎓 MBA em Engenharia de Software · **FIAP**<br/>
+📍 São Paulo, Brasil · aberto a oportunidades
 
 <a href="https://www.linkedin.com/in/devguillen/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
 <a href="mailto:gabriel.cagninguillen@gmail.com"><img src="https://img.shields.io/badge/E--mail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail" /></a>
 <img src="https://img.shields.io/badge/São_Paulo-Brasil-009C3B?style=for-the-badge" alt="São Paulo, Brasil" />
 
-</div>
+<br clear="right"/>
 
 ---
 
 ## 👨‍💻 Sobre mim
-
-<img align="right" width="230" src="./image.gif" alt="Gabriel Guillen" />
 
 Desenvolvedor com foco em **back-end** e visão **full stack**. Gosto de entender o problema de negócio antes de escrever código e de entregar soluções organizadas, testáveis e fáceis de manter.
 
