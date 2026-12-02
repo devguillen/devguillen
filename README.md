@@ -4,7 +4,7 @@
 
 <a href="https://git.io/typing-svg"><img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&pause=1200&color=2F81F7&vCenter=true&width=420&lines=Desenvolvedor+Back-end+%7C+Full+Stack;PHP+%C2%B7+TypeScript+%C2%B7+Vue.js+%C2%B7+Java;APIs+REST+%C2%B7+Docker+%C2%B7+PostgreSQL" alt="Desenvolvedor Back-end | Full Stack" /></a>
 
-💼 Estagiário Full Stack na **Firedev IT** · projeto **Sicredi Pioneira**<br/>
+💼 Estagiário Full Stack na **Firedev IT**<br/>
 🎓 MBA em Engenharia de Software · **FIAP**<br/>
 📍 São Paulo, Brasil · aberto a oportunidades
 
