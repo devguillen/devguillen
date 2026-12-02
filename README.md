@@ -16,6 +16,8 @@
 
 ## 👨‍💻 Sobre mim
 
+Desenvolvedor com foco em **back-end** e visão **full stack**. Gosto de entender o problema de negócio antes de escrever código e de entregar soluções organizadas, testáveis e fáceis de manter. Hoje construo o novo site da **Sicredi Pioneira** na **Firedev IT**, das APIs ao front-end.
+
 ```sql
 -- sobre_mim.sql
 SELECT
@@ -36,33 +38,10 @@ WHERE cidade = 'São Paulo'
 
 ## 🛠️ Stack
 
-<details>
-<summary><b>📦 pom.xml</b>: clique para abrir as dependências</summary>
-
-```xml
-<project>
-    <artifactId>gabriel-guillen</artifactId>
-    <version>1.5-SNAPSHOT</version>  <!-- 1,5 ano de estrada -->
-
-    <dependencies>
-        <!-- back-end -->
-        <dependency>PHP · Laravel</dependency>
-        <dependency>Java · Spring Boot</dependency>
-        <dependency>Node.js · Express · TypeScript</dependency>
-
-        <!-- front-end -->
-        <dependency>Vue.js · React · Next.js · Tailwind CSS</dependency>
-
-        <!-- dados -->
-        <dependency>PostgreSQL · MySQL · Redis · MongoDB · Prisma</dependency>
-
-        <!-- devops -->
-        <dependency>Docker · Nginx · GitHub Actions · Git</dependency>
-    </dependencies>
-</project>
-```
-
-</details>
+**Back-end** · PHP, Laravel, Java, Spring Boot, Node.js, Express e TypeScript<br/>
+**Front-end** · Vue.js, React, Next.js e Tailwind CSS<br/>
+**Banco de dados** · PostgreSQL, MySQL, Redis, MongoDB e Prisma<br/>
+**DevOps e ferramentas** · Docker, Nginx, GitHub Actions e Git
 
 ---
 
