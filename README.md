@@ -14,6 +14,8 @@
 
 ## 👨‍💻 Sobre mim
 
+<img align="right" width="230" src="./image.gif" alt="Gabriel Guillen" />
+
 Desenvolvedor com foco em **back-end** e visão **full stack**. Gosto de entender o problema de negócio antes de escrever código e de entregar soluções organizadas, testáveis e fáceis de manter.
 
 - 🔭 **Hoje:** Estagiário em Desenvolvimento de Software (Full Stack) na **Firedev IT**, construindo o novo site da **Sicredi Pioneira** para a unidade Altos da Serra: modelagem das APIs, back-end em **PHP** e **TypeScript**, front-end em **Vue.js**, integrações e ambientes com **Docker**, em time ágil (Scrum e Kanban).
